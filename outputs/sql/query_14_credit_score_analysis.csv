@@ -1,0 +1,5 @@
+CreditScoreCategory,customers,avg_credit_score,churned,churn_rate_pct
+Excellent (750+),1598,796.63,313,19.59
+Good (650-750),3465,696.24,667,19.25
+Fair (550-650),3316,604.87,689,20.78
+Poor (<550),1621,502.19,368,22.70

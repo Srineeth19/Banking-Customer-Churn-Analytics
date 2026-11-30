@@ -1,0 +1,7 @@
+dimension,segment,customers,avg_estimated_salary,total_balance
+Churn Status,Churned,2037,101465.68,185588094.63
+Churn Status,Retained,7963,99738.39,579270798.25
+Salary Segment,Premium (100k+),5010,149667.57,386789600.84
+Salary Segment,High (60k-100k),2029,79821.77,154392949.79
+Salary Segment,Medium (30k-60k),1483,45243.32,114036452.91
+Salary Segment,Low (<30k),1478,14894.23,109639889.34

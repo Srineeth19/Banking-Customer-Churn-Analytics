@@ -1,0 +1,3 @@
+CustomerStatus,High Risk,Low Risk,Medium Risk,total,actual_churn_rate_pct,churned
+Active,370,1869,2912,5151,14.27,735
+Inactive,2506,33,2310,4849,26.85,1302

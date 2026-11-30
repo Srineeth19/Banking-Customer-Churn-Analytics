@@ -1,0 +1,9 @@
+check_id,check_name,status,details
+C01,Missing values,PASS,No missing values in any of the 14 columns.
+C02,Duplicate records,PASS,No exact duplicate rows. All customer records retained.
+C03,Data types,PASS,All columns validated and coerced to expected types.
+C04,Categorical domain validation,PASS,Geography and Gender domains match the expected business values.
+C05,Binary flag validation,PASS,"HasCrCard, IsActiveMember and Exited contain only binary 0/1 values."
+C06,Numerical range validation,PASS,All numeric columns fall within documented business-rule bounds.
+C07,CustomerId consistency,PASS,"CustomerId is unique across all records (10000 distinct ids), no non-positive ids."
+C08,Cleaning summary,PASS,"Cleaning finished. Rows before=10000, rows after=10000, checks executed=7, actions taken=0."

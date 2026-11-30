@@ -1,0 +1,3 @@
+CustomerStatus,customers,churned,retained,churn_rate_pct
+Active,5151,735,4416,14.27
+Inactive,4849,1302,3547,26.85

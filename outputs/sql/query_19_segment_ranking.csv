@@ -1,0 +1,18 @@
+segment_dimension,segment,customers,churn_rate_pct
+AgeGroup,50-59,869,0.5604
+BalanceSegment,Low (0-50k),75,0.3467
+AgeGroup,40-49,2618,0.3079
+AgeGroup,60+,526,0.2795
+BalanceSegment,High (100k+),4799,0.2523
+CreditScoreCategory,Poor (<550),1621,0.2270
+TenureGroup,9-10 yrs,1474,0.2130
+TenureGroup,0-2 yrs,2496,0.2115
+CreditScoreCategory,Fair (550-650),3316,0.2078
+TenureGroup,3-5 yrs,3010,0.2076
+BalanceSegment,Medium (50k-100k),1509,0.1988
+CreditScoreCategory,Excellent (750+),1598,0.1959
+CreditScoreCategory,Good (650-750),3465,0.1925
+TenureGroup,6-8 yrs,3020,0.1887
+BalanceSegment,Zero Balance,3617,0.1382
+AgeGroup,30-39,4346,0.1088
+AgeGroup,18-29,1641,0.0756

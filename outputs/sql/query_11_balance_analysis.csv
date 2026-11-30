@@ -1,0 +1,5 @@
+BalanceSegment,customers,avg_balance,total_balance,churned,churn_rate_pct
+High (100k+),4799,132391.09,635344861.38,1211,25.23
+Medium (50k-100k),1509,83867.11,126555466.60,300,19.88
+Low (0-50k),75,39447.53,2958564.90,26,34.67
+Zero Balance,3617,0.00,0.00,500,13.82

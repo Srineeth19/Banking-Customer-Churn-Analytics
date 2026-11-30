@@ -1,0 +1,15 @@
+column,missing_count,missing_percent,status
+RowNumber,0,0.0,OK
+CustomerId,0,0.0,OK
+Surname,0,0.0,OK
+CreditScore,0,0.0,OK
+Geography,0,0.0,OK
+Gender,0,0.0,OK
+Age,0,0.0,OK
+Tenure,0,0.0,OK
+Balance,0,0.0,OK
+NumOfProducts,0,0.0,OK
+HasCrCard,0,0.0,OK
+IsActiveMember,0,0.0,OK
+EstimatedSalary,0,0.0,OK
+Exited,0,0.0,OK

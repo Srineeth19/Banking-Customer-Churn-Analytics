@@ -1,0 +1,59 @@
+======================================================================
+BANK CUSTOMER CHURN - DATASET INFORMATION REPORT
+======================================================================
+Source file            : Churn_Modelling.csv
+Dataset dimensions     : 10000 rows x 14 columns
+
+----------------------------------------------------------------------
+COLUMN INFORMATION
+----------------------------------------------------------------------
+RowNumber            | dtype=int64      | non-null=10000 | unique=10000
+CustomerId           | dtype=int64      | non-null=10000 | unique=10000
+Surname              | dtype=object     | non-null=10000 | unique= 2932
+CreditScore          | dtype=int64      | non-null=10000 | unique=  460
+Geography            | dtype=object     | non-null=10000 | unique=    3
+Gender               | dtype=object     | non-null=10000 | unique=    2
+Age                  | dtype=int64      | non-null=10000 | unique=   70
+Tenure               | dtype=int64      | non-null=10000 | unique=   11
+Balance              | dtype=float64    | non-null=10000 | unique= 6382
+NumOfProducts        | dtype=int64      | non-null=10000 | unique=    4
+HasCrCard            | dtype=int64      | non-null=10000 | unique=    2
+IsActiveMember       | dtype=int64      | non-null=10000 | unique=    2
+EstimatedSalary      | dtype=float64    | non-null=10000 | unique= 9999
+Exited               | dtype=int64      | non-null=10000 | unique=    2
+
+----------------------------------------------------------------------
+TARGET VARIABLE
+----------------------------------------------------------------------
+Exited = 1 : customer churned (left the bank)
+Exited = 0 : customer retained (remained with the bank)
+======================================================================
+UNIQUE VALUE ANALYSIS (CATEGORICAL DOMAINS)
+======================================================================
+
+Geography  (unique values: 3)
+    France       :   5014  (50.14%)
+    Germany      :   2509  (25.09%)
+    Spain        :   2477  (24.77%)
+
+Gender  (unique values: 2)
+    Male         :   5457  (54.57%)
+    Female       :   4543  (45.43%)
+
+NumOfProducts  (unique values: 4)
+    1            :   5084  (50.84%)
+    2            :   4590  (45.90%)
+    3            :    266  (2.66%)
+    4            :     60  (0.60%)
+
+HasCrCard  (unique values: 2)
+    1            :   7055  (70.55%)
+    0            :   2945  (29.45%)
+
+IsActiveMember  (unique values: 2)
+    1            :   5151  (51.51%)
+    0            :   4849  (48.49%)
+
+Exited  (unique values: 2)
+    0            :   7963  (79.63%)
+    1            :   2037  (20.37%)

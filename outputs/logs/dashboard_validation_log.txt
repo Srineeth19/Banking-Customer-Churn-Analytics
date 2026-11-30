@@ -1,0 +1,98 @@
+[2026-11-30 08:22:50] ========================================================================
+[2026-11-30 08:22:50] DASHBOARD VALIDATION LOG - Banking Customer Churn Analytics
+[2026-11-30 08:22:50] ========================================================================
+[2026-11-30 08:22:50] CHECK 1: Required output files
+[2026-11-30 08:22:50]   [OK]   outputs/python/dataset_information.txt (2,628 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/python/data_quality_report.csv (804 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/python/missing_values_report.csv (309 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/python/duplicate_analysis.txt (431 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/python/descriptive_statistics.csv (541 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/python/churn_distribution.csv (110 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/python/feature_engineering_summary.txt (3,177 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/eda/churn_distribution.png (40,124 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/eda/geography_churn.png (54,356 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/eda/age_group_churn.png (64,101 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/eda/gender_churn.png (36,980 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/eda/activity_churn.png (47,871 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/eda/product_usage_churn.png (60,563 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/eda/balance_churn.png (64,468 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/eda/credit_score_churn.png (65,650 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/eda/tenure_churn.png (56,902 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/eda/salary_churn.png (64,667 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/eda/credit_card_churn.png (48,264 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/eda/balance_distribution.png (95,578 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/eda/geography_churn_summary.csv (133 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/eda/age_churn_summary.csv (174 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/eda/activity_churn_summary.csv (114 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/eda/product_churn_summary.csv (135 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/eda/business_insights.md (3,271 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/sql/query_01_customer_count.csv (24 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/sql/query_02_churn_count.csv (25 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/sql/query_03_retained_customers.csv (26 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/sql/query_04_overall_churn_rate.csv (117 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/sql/query_05_geography_analysis.csv (137 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/sql/query_06_gender_analysis.csv (86 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/sql/query_07_age_analysis.csv (186 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/sql/query_08_tenure_analysis.csv (174 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/sql/query_09_activity_analysis.csv (98 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/sql/query_10_product_analysis.csv (117 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/sql/query_11_balance_analysis.csv (268 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/sql/query_12_high_balance_churn.csv (3,648 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/sql/query_13_salary_analysis.csv (397 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/sql/query_14_credit_score_analysis.csv (222 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/sql/query_15_customer_segments.csv (864 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/sql/query_16_above_average_balance.csv (365,446 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/sql/query_17_below_average_credit.csv (361,670 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/sql/query_18_geography_ranking.csv (161 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/sql/query_19_segment_ranking.csv (678 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/sql/query_20_customer_cte_analysis.csv (368 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/sql/query_21_balance_ranking.csv (578,346 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/sql/query_22_cumulative_balance.csv (601,925 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/sql/query_23_inactive_high_balance.csv (236,009 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/sql/query_24_risk_analysis.csv (747 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/sql/query_25_retention_view.csv (501 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/risk_analysis/customer_risk_scores.csv (1,530,033 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/risk_analysis/customer_risk_distribution.csv (97 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/risk_analysis/high_risk_customers.csv (448,117 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/risk_analysis/risk_by_geography.csv (185 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/risk_analysis/risk_by_age_group.csv (237 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/risk_analysis/risk_by_activity.csv (156 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/risk_analysis/risk_financial_exposure.csv (461 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/risk_analysis/risk_methodology.md (4,040 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/logs/data_cleaning_log.txt (1,578 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/logs/database_import_log.txt (1,685 bytes)
+[2026-11-30 08:22:50]   [OK]   outputs/logs/sql_execution_log.txt (2,862 bytes)
+[2026-11-30 08:22:50] CHECK 2: Dataset dimensions
+[2026-11-30 08:22:50]   [OK]   cleaned dataset is 10000 x 18 (actual: (10000, 18))
+[2026-11-30 08:22:50] CHECK 3: Data quality report
+[2026-11-30 08:22:50]   [OK]   all 8 cleaning checks PASS
+[2026-11-30 08:22:50] CHECK 4: Python vs SQL KPI consistency
+[2026-11-30 08:22:50]   [OK]   total=10000, churned=2037, churn rate=20.37% (Python == SQL)
+[2026-11-30 08:22:50]   [OK]   geography churn rates identical across EDA and SQL
+[2026-11-30 08:22:50]   [OK]   high-risk customers: 2876 (Python heuristic); 4 high-risk CustomerStatus x AgeGroup segments (SQL classification) - both produced from the same database
+[2026-11-30 08:22:50] CHECK 5: Risk scoring integrity
+[2026-11-30 08:22:50]   [OK]   scores in [0,100], thresholds respected, 10000 unique customers, no missing scores
+[2026-11-30 08:22:50] CHECK 6: DAX measure logic - expected values recomputed from data
+[2026-11-30 08:22:50]   [OK]   Total Customers = 10,000
+[2026-11-30 08:22:50]   [OK]   Churned Customers = 2,037
+[2026-11-30 08:22:50]   [OK]   Retained Customers = 7,963
+[2026-11-30 08:22:50]   [OK]   Churn Rate = 20.37%
+[2026-11-30 08:22:50]   [OK]   Retention Rate = 79.63%
+[2026-11-30 08:22:50]   [OK]   Active Customers = 5,151
+[2026-11-30 08:22:50]   [OK]   Inactive Customers = 4,849
+[2026-11-30 08:22:50]   [OK]   Average Customer Age = 38.92
+[2026-11-30 08:22:50]   [OK]   Average Credit Score = 650.53
+[2026-11-30 08:22:50]   [OK]   Average Customer Balance = 76485.89
+[2026-11-30 08:22:50]   [OK]   Total Customer Balance = 764,858,892.88
+[2026-11-30 08:22:50]   [OK]   Churned Customer Balance = 185,588,094.63
+[2026-11-30 08:22:50]   [OK]   High-Risk Customers = 2,876
+[2026-11-30 08:22:50]   [OK]   Medium-Risk Customers = 5,222
+[2026-11-30 08:22:50]   [OK]   Low-Risk Customers = 1,902
+[2026-11-30 08:22:50]   [OK]   High-Risk Customer % = 28.76%
+[2026-11-30 08:22:50] CHECK 7: Pipeline logs
+[2026-11-30 08:22:50]   [OK]   outputs/logs/data_cleaning_log.txt
+[2026-11-30 08:22:50]   [OK]   outputs/logs/database_import_log.txt
+[2026-11-30 08:22:50]   [OK]   outputs/logs/sql_execution_log.txt
+[2026-11-30 08:22:50] ========================================================================
+[2026-11-30 08:22:50] VALIDATION RESULT: ALL CHECKS PASSED - the pipeline is internally consistent and ready for the Power BI build.
+[2026-11-30 08:22:50] ========================================================================

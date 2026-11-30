@@ -1,0 +1,12 @@
+feature,importance
+Age,0.3951
+NumOfProducts,0.3047
+IsActiveMember,0.1163
+Balance,0.0858
+Geography_Germany,0.0482
+CreditScore,0.0179
+Gender_Male,0.0147
+EstimatedSalary,0.0142
+Tenure,0.0027
+HasCrCard,0.0003
+Geography_Spain,0.0002

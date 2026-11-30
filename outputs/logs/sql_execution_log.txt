@@ -1,0 +1,39 @@
+2026-11-30 08:22:49 | ======================================================================
+2026-11-30 08:22:49 | SQL EXECUTION LOG - Banking Customer Churn Analytics
+2026-11-30 08:22:49 | ======================================================================
+2026-11-30 08:22:49 | Connected to 127.0.0.1:3306/banking_analytics
+2026-11-30 08:22:49 | Processing data_analysis.sql...
+2026-11-30 08:22:49 |   setup statements executed from data_analysis.sql
+2026-11-30 08:22:49 |   [01] query_01_customer_count.csv: 1 rows, 0.002s
+2026-11-30 08:22:49 |   [02] query_02_churn_count.csv: 1 rows, 0.001s
+2026-11-30 08:22:49 |   [03] query_03_retained_customers.csv: 1 rows, 0.001s
+2026-11-30 08:22:49 |   [04] query_04_overall_churn_rate.csv: 1 rows, 0.004s
+2026-11-30 08:22:49 |   [05] query_05_geography_analysis.csv: 3 rows, 0.021s
+2026-11-30 08:22:49 |   [06] query_06_gender_analysis.csv: 2 rows, 0.008s
+2026-11-30 08:22:49 |   [07] query_07_age_analysis.csv: 5 rows, 0.010s
+2026-11-30 08:22:49 |   [08] query_08_tenure_analysis.csv: 4 rows, 0.012s
+2026-11-30 08:22:49 |   [09] query_09_activity_analysis.csv: 2 rows, 0.010s
+2026-11-30 08:22:49 |   [10] query_10_product_analysis.csv: 4 rows, 0.006s
+2026-11-30 08:22:49 |   [11] query_11_balance_analysis.csv: 4 rows, 0.015s
+2026-11-30 08:22:49 |   [12] query_12_high_balance_churn.csv: 50 rows, 0.004s
+2026-11-30 08:22:49 |   [13] query_13_salary_analysis.csv: 6 rows, 0.017s
+2026-11-30 08:22:49 |   [14] query_14_credit_score_analysis.csv: 4 rows, 0.016s
+2026-11-30 08:22:49 |   [15] query_15_customer_segments.csv: 15 rows, 0.026s
+2026-11-30 08:22:49 | Processing advanced_queries.sql...
+2026-11-30 08:22:49 |   setup statements executed from advanced_queries.sql
+2026-11-30 08:22:49 |   [16] query_16_above_average_balance.csv: 5919 rows, 0.042s
+2026-11-30 08:22:49 |   [17] query_17_below_average_credit.csv: 4937 rows, 0.035s
+2026-11-30 08:22:49 |   [18] query_18_geography_ranking.csv: 3 rows, 0.010s
+2026-11-30 08:22:49 |   [19] query_19_segment_ranking.csv: 17 rows, 0.073s
+2026-11-30 08:22:49 |   [20] query_20_customer_cte_analysis.csv: 4 rows, 0.032s
+2026-11-30 08:22:50 |   [21] query_21_balance_ranking.csv: 10000 rows, 0.042s
+2026-11-30 08:22:50 |   [22] query_22_cumulative_balance.csv: 10000 rows, 0.094s
+2026-11-30 08:22:50 | Processing risk_analysis.sql...
+2026-11-30 08:22:50 |   setup statements executed from risk_analysis.sql
+2026-11-30 08:22:50 |   [23] query_23_inactive_high_balance.csv: 3070 rows, 0.022s
+2026-11-30 08:22:50 |   [24] query_24_risk_analysis.csv: 10 rows, 0.016s
+2026-11-30 08:22:50 | Processing views.sql...
+2026-11-30 08:22:50 |   setup statements executed from views.sql
+2026-11-30 08:22:50 |   [25] query_25_retention_view.csv: 6 rows, 0.021s
+2026-11-30 08:22:50 | SQL suite complete: 25 queries executed and exported.
+2026-11-30 08:22:50 | MySQL connection closed.

@@ -1,0 +1,5 @@
+TenureGroup,customers,churned,churn_rate_pct,avg_tenure
+0-2 yrs,2496,528,21.15,1.25
+3-5 yrs,3010,625,20.76,4.00
+6-8 yrs,3020,570,18.87,7.02
+9-10 yrs,1474,314,21.30,9.33

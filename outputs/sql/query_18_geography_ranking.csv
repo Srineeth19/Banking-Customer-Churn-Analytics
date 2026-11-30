@@ -1,0 +1,4 @@
+Geography,customers,churned,churn_rate_pct,churn_rate_rank,customer_count_rank
+Germany,2509,814,32.44,1,2
+Spain,2477,413,16.67,2,3
+France,5014,810,16.15,3,1

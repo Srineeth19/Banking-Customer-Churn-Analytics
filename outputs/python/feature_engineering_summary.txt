@@ -1,0 +1,77 @@
+========================================================================
+FEATURE ENGINEERING SUMMARY
+========================================================================
+Input  : dataset/processed/Banking_Customer_Churn_Cleaned_base.csv (10000 rows)
+Output : dataset/processed/Banking_Customer_Churn_Cleaned.csv (10000 rows x 18 columns)
+
+Derived columns and segmentation boundaries:
+------------------------------------------------------------------------
+1. AgeGroup
+    bins: 18-29, 30-39, 40-49, 50-59, 60+
+    rationale: churn risk increases with age in this dataset; bands
+    follow the standard 10-year customer-lifecycle bands.
+2. TenureGroup
+    bins: 0-2 yrs, 3-5 yrs, 6-8 yrs, 9-10 yrs
+    rationale: tenure ranges 0-10 years; short-tenure customers churn
+    at higher rates, so the granularity focuses on the low end.
+3. BalanceSegment
+    bins: Zero Balance (=0), Low (0-50k), Medium (50k-100k), High (100k+)
+    rationale: zero-balance customers behave distinctly; 50k/100k are
+    common retail-banking high-value thresholds.
+4. CreditScoreCategory
+    bins: Poor (<550), Fair (550-650), Good (650-750), Excellent (750+)
+    rationale: matches standard credit-score banding used by banks.
+5. CustomerStatus
+    mapping: IsActiveMember=1 -> Active, IsActiveMember=0 -> Inactive
+    rationale: direct, auditable mapping of the activity flag.
+6. EstimatedSalarySegment
+    bins: Low (<30k), Medium (30k-60k), High (60k-100k), Premium (100k+)
+    rationale: even quartiles over the observed salary distribution.
+
+Excluded from analytical features:
+    RowNumber - synthetic row index, no business meaning
+    Surname   - privacy-sensitive identifier, not required for analysis
+
+Per-column value distributions of derived segments:
+------------------------------------------------------------------------
+
+AgeGroup:
+    30-39                      4346  (43.46%)
+    40-49                      2618  (26.18%)
+    18-29                      1641  (16.41%)
+    50-59                       869  ( 8.69%)
+    60+                         526  ( 5.26%)
+
+TenureGroup:
+    6-8 yrs                    3020  (30.20%)
+    3-5 yrs                    3010  (30.10%)
+    0-2 yrs                    2496  (24.96%)
+    9-10 yrs                   1474  (14.74%)
+
+BalanceSegment:
+    High (100k+)               4799  (47.99%)
+    Zero Balance               3617  (36.17%)
+    Medium (50k-100k)          1509  (15.09%)
+    Low (0-50k)                  75  ( 0.75%)
+
+CreditScoreCategory:
+    Good (650-750)             3465  (34.65%)
+    Fair (550-650)             3316  (33.16%)
+    Poor (<550)                1621  (16.21%)
+    Excellent (750+)           1598  (15.98%)
+
+CustomerStatus:
+    Active                     5151  (51.51%)
+    Inactive                   4849  (48.49%)
+
+EstimatedSalarySegment:
+    Premium (100k+)            5010  (50.10%)
+    High (60k-100k)            2029  (20.29%)
+    Medium (30k-60k)           1483  (14.83%)
+    Low (<30k)                 1478  (14.78%)
+
+Validation performed:
+    - Row count preserved: 10000 (input 10000)
+    - CustomerId unique: True
+    - Missing values in engineered dataset: 0
+    - Column count: 18 (12 source + 6 derived)

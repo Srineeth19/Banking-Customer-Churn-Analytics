@@ -1,0 +1,7 @@
+,Logistic Regression,Random Forest,Gradient Boosting
+accuracy,0.808,0.8635,0.87
+precision,0.5891,0.7702,0.7928
+recall,0.1867,0.4693,0.4889
+f1_score,0.2836,0.5832,0.6049
+roc_auc,0.7748,0.8534,0.8708
+test_customers,2000.0,2000.0,2000.0

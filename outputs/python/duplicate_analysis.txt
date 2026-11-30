@@ -1,0 +1,10 @@
+======================================================================
+DUPLICATE ANALYSIS REPORT
+======================================================================
+Total rows in dataset            : 10000
+Exact duplicate rows (all 14 cols): 0
+Duplicate rate                    : 0.0000%
+
+RESULT: No exact duplicate records found. No rows removed.
+
+Duplicate CustomerId values       : 0 (CustomerId is the intended business key)

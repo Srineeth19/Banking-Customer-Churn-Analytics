@@ -1,0 +1,20 @@
+# Banking Customer Churn & Risk Analytics - Python requirements
+# Python 3.13 (also compatible with 3.10+)
+
+# Data manipulation
+pandas>=2.2
+numpy>=2.0
+
+# Visualization
+matplotlib>=3.8
+seaborn>=0.13
+
+# Machine learning (churn probability models)
+scikit-learn>=1.6
+
+# Database connectivity
+mysql-connector-python>=26.0
+SQLAlchemy>=2.0
+
+# Notebook (optional, for notebooks/banking_customer_analysis.ipynb)
+nbformat>=5.11

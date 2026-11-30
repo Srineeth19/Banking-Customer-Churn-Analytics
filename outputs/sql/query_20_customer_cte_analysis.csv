@@ -1,0 +1,5 @@
+engagement_segment,customers,churned,churn_rate_pct,total_balance,avg_balance,churn_rate_diff_vs_avg
+Single-product Inactive,2521,924,36.65,247551834.69,98195.89,16.28
+Single-product Active,2563,485,18.92,253485875.51,98902.02,-1.45
+Multi-product Inactive,2328,378,16.24,126472758.72,54326.79,-4.13
+Multi-product Active,2588,250,9.66,137348423.96,53071.26,-10.71

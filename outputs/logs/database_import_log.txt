@@ -1,0 +1,24 @@
+2026-11-30 08:22:46 | ======================================================================
+2026-11-30 08:22:46 | DATABASE IMPORT LOG - Banking Customer Churn Analytics
+2026-11-30 08:22:46 | ======================================================================
+2026-11-30 08:22:46 | Loaded cleaned dataset: 10000 rows x 18 columns
+2026-11-30 08:22:47 | Connected to MySQL Server at 127.0.0.1:3306
+2026-11-30 08:22:47 | Ensuring database 'banking_analytics' and table 'customers' exist...
+2026-11-30 08:22:47 | Database and table schema verified (CREATE DATABASE/TABLE IF NOT EXISTS).
+2026-11-30 08:22:49 | Converted 10000 records to typed row tuples (NULL-safe).
+2026-11-30 08:22:49 | Starting batched import (batch size 1000)...
+2026-11-30 08:22:49 |   batch 1: 1000 rows written (total 1000)
+2026-11-30 08:22:49 |   batch 2: 1000 rows written (total 2000)
+2026-11-30 08:22:49 |   batch 3: 1000 rows written (total 3000)
+2026-11-30 08:22:49 |   batch 4: 1000 rows written (total 4000)
+2026-11-30 08:22:49 |   batch 5: 1000 rows written (total 5000)
+2026-11-30 08:22:49 |   batch 6: 1000 rows written (total 6000)
+2026-11-30 08:22:49 |   batch 7: 1000 rows written (total 7000)
+2026-11-30 08:22:49 |   batch 8: 1000 rows written (total 8000)
+2026-11-30 08:22:49 |   batch 9: 1000 rows written (total 9000)
+2026-11-30 08:22:49 |   batch 10: 1000 rows written (total 10000)
+2026-11-30 08:22:49 | Import committed: 10000 rows written.
+2026-11-30 08:22:49 | VERIFICATION PASS: CSV rows=10000, DB rows=10000, distinct CustomerIds=10000
+2026-11-30 08:22:49 | Churned customers in database: 2037
+2026-11-30 08:22:49 | DATABASE IMPORT COMPLETE
+2026-11-30 08:22:49 | MySQL connection closed.
